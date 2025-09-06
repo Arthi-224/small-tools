@@ -1,0 +1,32 @@
+.one{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid;
+  width: 750px;
+  padding: 30px;
+  box-shadow: 1px solid gray;
+  border-radius: 8px;
+
+}
+body{
+ display: flex;
+ justify-content: center;
+ padding-top: 200px;
+
+} 
+.two{
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+    justify-content: center;
+    
+}
+#addTaskBtn{
+    color: white;
+    background-color: green;
+}
+#deleteTaskBtn{
+    color: white;
+    background-color: red;
+}

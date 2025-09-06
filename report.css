@@ -1,0 +1,53 @@
+.container{
+ position: relative;
+ margin-left: 500px;
+ margin-top: 200px;
+ border: 1px solid; 
+ box-shadow: 0.5px gray;
+ width: 500px;
+ height: 190px; 
+ background-color: slategrey;  
+    
+    
+}
+.search-box{
+ position: relative;
+ margin-left: 40px;
+ height: 35px;
+ 
+ gap: 40px;
+ display: flex;
+ justify-content: center;
+ 
+}
+
+#loading{
+    position: relative;
+    margin-left: 200px;
+    color: aliceblue;
+    display: none;
+}
+h1{
+    position: relative;
+    margin-left: 100px;
+
+    
+}
+#searchBtn{
+    background-color: blue;
+    display: flex;
+    width: 90px;
+    align-items: center;
+    border-radius: 5px;
+    color: whitesmoke
+    
+}
+#cityInput{
+    display: flex;
+    border-radius:5px ;
+    width: 300px;
+}
+.weather-info{
+    position: relative;
+    margin-left: 200px;
+}
